@@ -1,2 +1,1 @@
-# TINDOG-MASTER
-A copy of tinder for dogs
+TinDog Starting Files

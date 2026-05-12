@@ -1,0 +1,187 @@
+body {
+    font-family: "montserrat";
+    text-align: center;
+}
+
+h2,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "montserrat-bold";
+}
+
+.container-fluid {
+    padding: 7% 15%
+}
+
+.colored-section {
+    background-color: palevioletred;
+    color: aliceblue;
+}
+
+.white-section {
+    background-color: aliceblue;
+}
+
+/*************************NAVIGATION-BAR*******************/
+.navbar {
+    background-color: palevioletred;
+    padding: 0 0 4.5rem 0;
+}
+
+.navbar-nav {
+    margin-left: auto;
+}
+
+.navbar-brand {
+    font-family: "ubuntu";
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.nav-item {
+    padding-left: 18px;
+    padding-right: 18px;
+}
+
+.nav-link {
+    font-size: 1.2rem;
+    font-family: "montserrat-light";
+    color: blanchedalmond;
+}
+
+/******************Title*************************************/
+.first-heading {
+    font-family: "montserrat-black";
+    font-size: 3.5rem;
+    line-height: 1.5;
+}
+
+#title .container-fluid {
+    padding: 3% 15% 7%;
+    text-align: left;
+}
+
+.dog-img {
+    width: 20rem;
+    transform: rotate(25deg);
+    position: absolute;
+    right: 30%;
+}
+
+@media (max-width: 1028px) {
+    #title {
+        text-align: center;
+    }
+
+    .dog-img {
+        position: static;
+        transform: rotate(0);
+    }
+}
+
+.download-button {
+    margin: 5% 3% 5% 0;
+}
+
+/* FEATURE */
+#features {
+    position: relative;
+    padding: auto;
+}
+
+.feature-title {
+    font-size: 1.5rem;
+}
+
+.feature-column {
+    padding: 5%;
+}
+
+.feature-row {
+    margin: auto 10%;
+}
+
+.circle-icon {
+    color: palevioletred;
+    margin-bottom: 1rem;
+}
+
+.circle-icon:hover {
+    color: pink;
+    margin-bottom: 1rem;
+}
+
+p {
+    color: gray;
+}
+
+/* TESTIMONIALS */
+#testimonials {
+    background-color: palevioletred;
+}
+
+.testimonial-text {
+    font-size: 3rem;
+    line-height: 1.5;
+}
+
+.testimonial-image {
+    width: 10%;
+    border-radius: 100%;
+    margin: 20px;
+}
+
+#press {
+    padding-bottom: 3%;
+    background-color: palevioletred;
+    color: aliceblue;
+}
+
+.press-logo {
+    width: 15%;
+    margin: 20px 20px 50px;
+}
+
+.carousel-control-prev {
+    margin-left: -25%;
+}
+
+.carousel-control-next {
+    margin-right: -25%;
+}
+
+/* PRICING */
+.section-heading {
+    font-size: 3rem;
+    line-height: 1.5;
+}
+
+#pricing {
+    font-family: "montserrat";
+    padding: 3% 15%;
+}
+
+.pricing-column {
+    padding: 3% 2%;
+}
+
+.price-text {
+    font-size: 3rem;
+    line-height: 1.5;
+}
+
+/* FOOTER SECTION */
+#footer {
+    background-color: aliceblue;
+
+}
+
+.footer-logo {
+    margin: 10px 10px 30px;
+}
+.footer-text{
+    font-size: 1.5rem;
+}
